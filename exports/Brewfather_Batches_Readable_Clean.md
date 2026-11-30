@@ -1,4 +1,4 @@
-# Brewfather Batches - Clean Readable Master - updated 2026-11-29 11:49
+# Brewfather Batches - Clean Readable Master - updated 2026-11-30 13:00
 
 Total batches: 46
 
@@ -17,8 +17,8 @@ Total batches: 46
 | Item | Target | Actual |
 |---|---:|---:|
 | OG | 1.047 | 1.046 |
-| FG | 1.008 |  |
-| ABV % | 5.12 | 5 |
+| FG | 1.010 |  |
+| ABV % | 4.86 | 4.7 |
 | IBU | 24.3 | 24 |
 | Colour EBC | 4.1 | 4.1 |
 | Pre-boil gravity | 1.039 | 1.040 |
@@ -29,7 +29,7 @@ Total batches: 46
 | Kegged / bottling volume L | 10 |  |
 | Brewhouse efficiency % | 61.7 | 60.94 |
 | Mash efficiency % | 72 | 73.85 |
-| Measured attenuation % |  | 82 |
+| Measured attenuation % |  | 77.6 |
 
 ### Equipment / volumes
 - Equipment profile: 12 liter setup
@@ -104,6 +104,7 @@ Rest of brewday was standard.
   - 2026-11-23 10:24 Fermenting: Started d rest at 14dc. 
 
 Increased spunding valve to 3 psi.
+  - 2026-11-30 07:47 Fermenting: Started cold crash
 
 
 ## Batch #50 - Kalahari blond

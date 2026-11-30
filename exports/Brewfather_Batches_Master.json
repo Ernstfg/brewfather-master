@@ -2,17 +2,17 @@
   {
     "_archived": false,
     "_created": {
-      "_nanoseconds": 127000000,
-      "_seconds": 1795766786
+      "_nanoseconds": 568000000,
+      "_seconds": 1795975075
     },
     "_id": "tD72WtcnJU0K47FkSXIrIVVUyXhsqo",
     "_init": true,
-    "_rev": "EXFUPE14a8sDtw0s3SeNHTKQCiF8Ud",
+    "_rev": "cX3kpbdzouAAEkUj3hf1dWYrhUIBbe",
     "_timestamp": {
-      "_nanoseconds": 127000000,
-      "_seconds": 1795766786
+      "_nanoseconds": 129000000,
+      "_seconds": 1796017648
     },
-    "_timestamp_ms": 1795766786127,
+    "_timestamp_ms": 1796017648129,
     "_type": "batch",
     "_version": "3.1.6",
     "batchFermentables": [
@@ -572,10 +572,10 @@
     },
     "estimatedBuGuRatio": 0.53,
     "estimatedColor": 4.1,
-    "estimatedFg": 1.008,
+    "estimatedFg": 1.01,
     "estimatedIbu": 24,
     "estimatedOg": 1.046,
-    "estimatedRbRatio": 0.56,
+    "estimatedRbRatio": 0.54,
     "estimatedTotalGravity": 1.046,
     "events": [
       {
@@ -663,8 +663,8 @@
     "hidden": false,
     "hideBatchEvents": true,
     "mashStepsCount": 2,
-    "measuredAbv": 5,
-    "measuredAttenuation": 82,
+    "measuredAbv": 4.7,
+    "measuredAttenuation": 77.6,
     "measuredBatchSize": 12.2,
     "measuredBoilSize": 17.5,
     "measuredConversionEfficiency": null,
@@ -680,6 +680,11 @@
     "measurements": [],
     "name": "Batch",
     "notes": [
+      {
+        "note": "Started cold crash",
+        "status": "Fermenting",
+        "timestamp": 1796017638748
+      },
       {
         "note": "Started d rest at 14dc. \n\nIncreased spunding valve to 3 psi.",
         "status": "Fermenting",
@@ -726,19 +731,19 @@
       "_init": true,
       "_public": false,
       "_ref": "tNzx8hAT5OfMkgh4k0fYmUsrH8hNxl",
-      "_rev": "83REpEuMxnloGdGaM1AMS52EZQiRtZ",
+      "_rev": "JGuHkeiBDfDDXP9egOvdiwHvrj6qnh",
       "_timestamp": {
-        "_nanoseconds": 121000000,
-        "_seconds": 1795766786
+        "_nanoseconds": 563000000,
+        "_seconds": 1795975075
       },
-      "_timestamp_ms": 1795766786121,
+      "_timestamp_ms": 1795975075563,
       "_type": "recipe",
       "_uid": "iPD6GM7QMGbK1uTM33gRwN6czDG3",
       "_version": "3.1.6",
       "_versionId": "R853TnLnbXYktSNEcGsLEEwCxLY36Z",
       "_versionNumber": 2,
-      "abv": 5.12,
-      "attenuation": 0.824,
+      "abv": 4.86,
+      "attenuation": 0.78,
       "author": "Ernst Gouws",
       "avgWeightedHopstandTemp": 0,
       "batchSize": 12,
@@ -1139,7 +1144,7 @@
           }
         ]
       },
-      "fg": 1.008,
+      "fg": 1.01,
       "fgEstimated": 1.008,
       "fgFormula": "adv",
       "firstWortGravity": null,
@@ -1227,7 +1232,7 @@
       "ibuFormula": "tinseth",
       "img": "users/iPD6GM7QMGbK1uTM33gRwN6czDG3/images/recipes/MU06X8V9zEP11cbAQnGEm5fUIZajPn/MU06X8V9zEP11cbAQnGEm5fUIZajPn.png",
       "img_url": "https://firebasestorage.googleapis.com/v0/b/brewfather-app.appspot.com/o/users%2FiPD6GM7QMGbK1uTM33gRwN6czDG3%2Fimages%2Frecipes%2FMU06X8V9zEP11cbAQnGEm5fUIZajPn%2FMU06X8V9zEP11cbAQnGEm5fUIZajPn.png?alt=media",
-      "manualFg": false,
+      "manualFg": true,
       "mash": {
         "_created": {
           "_nanoseconds": 895000000,
@@ -1410,13 +1415,13 @@
       "notes": "Changes for second batch affected in recipe - \n\nDrop melanoiden. \n\nDrop IBUs to 24\n\nReduce saaz late hops. \n\nMash at 65. (Actual 66) \n\nLowered PH. \n\nLowered chloride. But lean malty. ",
       "nutrition": {
         "calories": {
-          "alcohol": 28.89569742532184,
-          "carbs": 14.837038576710599,
-          "kJ": 182.9777674325037,
-          "total": 43.73273600203243
+          "alcohol": 27.48145050774861,
+          "carbs": 16.521809713202405,
+          "kJ": 184.10964076445904,
+          "total": 44.00326022095101
         },
         "carbs": {
-          "total": 3.7389343097658374
+          "total": 4.1672785226247715
         }
       },
       "og": 1.047349593,
@@ -1425,7 +1430,7 @@
       "postBoilGravity": 1.047349593,
       "preBoilGravity": 1.039,
       "primaryTemp": 11,
-      "rbRatio": 0.54,
+      "rbRatio": 0.52,
       "searchTags": [],
       "style": {
         "_id": "default-5",
