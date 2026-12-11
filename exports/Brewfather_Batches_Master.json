@@ -7,12 +7,12 @@
     },
     "_id": "tD72WtcnJU0K47FkSXIrIVVUyXhsqo",
     "_init": true,
-    "_rev": "cX3kpbdzouAAEkUj3hf1dWYrhUIBbe",
+    "_rev": "pCag7g3fNugE7994ZCLOXCHTbD0Mfe",
     "_timestamp": {
-      "_nanoseconds": 129000000,
-      "_seconds": 1796017648
+      "_nanoseconds": 197000000,
+      "_seconds": 1796995282
     },
-    "_timestamp_ms": 1796017648129,
+    "_timestamp_ms": 1796995282197,
     "_type": "batch",
     "_version": "3.1.6",
     "batchFermentables": [
