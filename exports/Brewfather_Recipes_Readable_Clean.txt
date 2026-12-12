@@ -1,4 +1,4 @@
-Brewfather Recipes - Clean Readable Master - updated 2026-12-11 19:36
+Brewfather Recipes - Clean Readable Master - updated 2026-12-12 18:28
 ======================================================================
 
 Total recipes: 26
@@ -1123,26 +1123,26 @@ Created: 2024-11-29
 
 Targets
 --------------------
-OG: 1.050
-FG: 1.012
-ABV: 4.99%
-IBU: 24.7
-Color EBC: 24.4
+OG: 1.052
+FG: 1.013
+ABV: 5.12%
+IBU: 24.3
+Color EBC: 26.1
 Batch size L: 12
-Boil size L: 18
+Boil size L: 16.85
 
 Fermentables
 --------------------
-  - 2 kg Swaen Pilsner (59.7%, The Swaen, 1.9 EBC)
-  - 1 kg Swaen Munich Light (29.85%, The Swaen, 6.6 EBC)
-  - 0.2 kg Carafa Special II (5.97%, Weyermann, 558.376 EBC)
-  - 0.15 kg GoldSwaen Classic (4.48%, The Swaen, 61 EBC)
+  - 2.3 kg Swaen Pilsner (60.05%, The Swaen, 1.9 EBC)
+  - 1.15 kg Swaen Munich Light (30.03%, The Swaen, 6.6 EBC)
+  - 0.22 kg Carafa Special II (5.74%, Weyermann, 558.376 EBC)
+  - 0.16 kg GoldSwaen Classic (4.18%, The Swaen, 61 EBC)
 
 Hops
 --------------------
-  - 15 g Hallertau Perle - Boil, 60 min, 6.3% AA, 16.2 IBU
-  - 25 g Hallertauer Mittelfrueh - Boil, 10 min, 3.2% AA, 6.6 IBU
-  - 20 g Hallertauer Mittelfrueh - Aroma, 5 min, 99 °C, 3.2% AA, 1.9 IBU
+  - 25 g Hallertau Perle - Boil, 30 min, 6.3% AA, 19.7 IBU
+  - 30 g Hallertauer Mittelfrueh - Boil, 5 min, 3.2% AA, 3 IBU
+  - 20 g Saaz - Boil, 5 min, 2.6% AA, 1.6 IBU
 
 Yeast
 --------------------
@@ -1158,9 +1158,8 @@ Miscellaneous
 
 Mash profile
 --------------------
-  Profile: High fermentability plus mash out
-  - Temperature: 65 °C for 60 min
-  - Mash Out: 78 °C for 10 min
+  Profile: Short 30min
+  - mash: 65 °C for 30 min
 
 Fermentation profile
 --------------------
@@ -1172,9 +1171,9 @@ Fermentation profile
 Water profile
 --------------------
   Profile: spar spring
-  Ca 67.95, Mg 0.2, Na 3.3, Cl 82.45, SO4 62.1, HCO3 3.4
+  Ca 67.11, Mg 0.2, Na 3.3, Cl 81.5, SO4 61.37, HCO3 3.4
   SO4/Cl ratio: 0.75
-  Target mash pH: 5.28
+  Target mash pH: 5.31
 
 
 ==========================================================================================
