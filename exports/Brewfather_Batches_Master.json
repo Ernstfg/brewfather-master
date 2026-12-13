@@ -7,12 +7,12 @@
     },
     "_id": "tD72WtcnJU0K47FkSXIrIVVUyXhsqo",
     "_init": true,
-    "_rev": "pCag7g3fNugE7994ZCLOXCHTbD0Mfe",
+    "_rev": "8XzI4nhpAOHw0HN5JjihVQQRW2ThYi",
     "_timestamp": {
-      "_nanoseconds": 197000000,
-      "_seconds": 1796995282
+      "_nanoseconds": 527000000,
+      "_seconds": 1797144066
     },
-    "_timestamp_ms": 1796995282197,
+    "_timestamp_ms": 1797144066527,
     "_type": "batch",
     "_version": "3.1.6",
     "batchFermentables": [
@@ -496,8 +496,8 @@
       }
     ],
     "boilStepsCount": 3,
-    "bottlingDate": 1796107502534,
-    "bottlingDateSet": false,
+    "bottlingDate": 1797143264030,
+    "bottlingDateSet": true,
     "brewControllerEnabled": false,
     "brewDate": 1794866400000,
     "brewer": "Ernst Gouws",
@@ -622,16 +622,6 @@
       },
       {
         "active": true,
-        "dayEvent": true,
-        "description": "Bottling Day (Marigold Lager)",
-        "descriptionHTML": "Bottling Day (Marigold Lager)",
-        "eventText": "Bottling Day",
-        "eventType": "event-batch-bottling-day",
-        "time": 1796112000000,
-        "title": "Bottling Day - Batch #51 (Marigold Lager)"
-      },
-      {
-        "active": true,
         "dayEvent": false,
         "description": "Fermentation Profile Step: Cold Crash (Fermentation) @ 2 °C",
         "descriptionHTML": "Fermentation Profile Step:<br>Cold Crash (Fermentation) @ 2 °C",
@@ -649,6 +639,16 @@
         "eventType": "event-batch-ferm-completed",
         "time": 1796284800000,
         "title": "Completed - Batch #51 (Marigold Lager)"
+      },
+      {
+        "active": true,
+        "dayEvent": true,
+        "description": "Bottling Day (Marigold Lager)",
+        "descriptionHTML": "Bottling Day (Marigold Lager)",
+        "eventText": "Bottling Day",
+        "eventType": "event-batch-bottling-day",
+        "time": 1797148800000,
+        "title": "Bottling Day - Batch #51 (Marigold Lager)"
       }
     ],
     "featureContracts": {
@@ -680,6 +680,12 @@
     "measurements": [],
     "name": "Batch",
     "notes": [
+      {
+        "note": "",
+        "status": "Conditioning",
+        "timestamp": 1797143263662,
+        "type": "statusChanged"
+      },
       {
         "note": "Started cold crash",
         "status": "Fermenting",
@@ -1792,24 +1798,24 @@
         }
       ]
     },
-    "status": "Fermenting",
+    "status": "Conditioning",
     "tasteRating": 0,
     "updatedBy": "user"
   },
   {
-    "_archived": false,
+    "_archived": true,
     "_created": {
       "_nanoseconds": 561000000,
       "_seconds": 1794285956
     },
     "_id": "6MctqbomG2ccYOSWiO6NlutsSfXt8S",
     "_init": true,
-    "_rev": "yAzfOqpdyYHcm6rVmMNWNNfxeCEe8h",
+    "_rev": "CQ0UNK69CUQzR98BeKGYvjPVI3VlCO",
     "_timestamp": {
-      "_nanoseconds": 273000000,
-      "_seconds": 1795341393
+      "_nanoseconds": 953000000,
+      "_seconds": 1797144887
     },
-    "_timestamp_ms": 1795341393273,
+    "_timestamp_ms": 1797144887953,
     "_type": "batch",
     "_version": "3.1.6",
     "batchFermentables": [
@@ -2522,7 +2528,7 @@
         "title": "Brew Day - Reminder - Batch #50 (Kalahari blond)"
       },
       {
-        "active": true,
+        "active": false,
         "dayEvent": false,
         "description": "Fermentation Profile Step: crash @ 2 °C",
         "descriptionHTML": "Fermentation Profile Step:<br>crash @ 2 °C",
@@ -2532,7 +2538,7 @@
         "title": "Fermentation Step - Batch #50 (Kalahari blond)"
       },
       {
-        "active": true,
+        "active": false,
         "dayEvent": true,
         "description": "Bottling Day (Kalahari blond)",
         "descriptionHTML": "Bottling Day (Kalahari blond)",
@@ -2542,7 +2548,7 @@
         "title": "Bottling Day - Batch #50 (Kalahari blond)"
       },
       {
-        "active": true,
+        "active": false,
         "dayEvent": false,
         "description": "Fermentation Profile Step: Completed - crash @ 2 °C",
         "descriptionHTML": "Fermentation Profile Step:<br>Completed - crash @ 2 °C",
@@ -2581,6 +2587,18 @@
     "measurements": [],
     "name": "Batch",
     "notes": [
+      {
+        "note": "",
+        "status": "Archived",
+        "timestamp": 1797144886696,
+        "type": "statusChanged"
+      },
+      {
+        "note": "",
+        "status": "Completed",
+        "timestamp": 1797144884896,
+        "type": "statusChanged"
+      },
       {
         "note": "",
         "status": "Conditioning",
@@ -3876,7 +3894,7 @@
         }
       ]
     },
-    "status": "Conditioning",
+    "status": "Archived",
     "tasteRating": 0,
     "updatedBy": "user"
   },

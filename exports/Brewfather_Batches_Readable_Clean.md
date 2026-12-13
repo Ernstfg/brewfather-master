@@ -1,17 +1,17 @@
-# Brewfather Batches - Clean Readable Master - updated 2026-12-12 18:28
+# Brewfather Batches - Clean Readable Master - updated 2026-12-13 17:29
 
 Total batches: 46
 
 ## Batch #51 - Marigold Lager
 
 ### Overview
-- Status: Fermenting
+- Status: Conditioning
 - Style: International Pale Lager
 - Type: All Grain
 - Brewer: Ernst Gouws
 - Brew date: 2026-11-17
 - Fermentation start: 2026-11-18
-- Kegging / bottling date: 2026-12-01
+- Kegging / bottling date: 2026-12-13
 
 ### Targets vs actuals
 | Item | Target | Actual |
@@ -105,12 +105,13 @@ Rest of brewday was standard.
 
 Increased spunding valve to 3 psi.
   - 2026-11-30 07:47 Fermenting: Started cold crash
+  - 2026-12-13 08:27 Conditioning (statusChanged)
 
 
 ## Batch #50 - Kalahari blond
 
 ### Overview
-- Status: Conditioning
+- Status: Archived
 - Style: Blonde Ale
 - Type: All Grain
 - Brewer: Ernst Gouws
@@ -202,6 +203,8 @@ Still getting that fruity aroma as in the previous high voltage batch although t
   - 2026-11-08 17:00 Planning: Pitched 8grams yeast at 31.2 dc.
   - 2026-11-08 17:35 Fermenting (statusChanged)
   - 2026-11-17 06:47 Conditioning (statusChanged)
+  - 2026-12-13 08:54 Completed (statusChanged)
+  - 2026-12-13 08:54 Archived (statusChanged)
 
 
 ## Batch #49 - Kalahari blond
