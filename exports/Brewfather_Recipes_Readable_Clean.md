@@ -1,4 +1,4 @@
-# Brewfather Recipes - Clean Readable Master - updated 2026-12-13 17:29
+# Brewfather Recipes - Clean Readable Master - updated 2026-12-14 18:50
 
 Total recipes: 26
 
@@ -942,27 +942,26 @@ No dry hops
 - Created: 2024-11-29
 
 ### Targets
-- OG: 1.052
-- FG: 1.013
+- OG: 1.050
+- FG: 1.011
 - ABV: 5.12%
-- IBU: 24.3
-- Color EBC: 26.1
+- IBU: 24.5
+- Color EBC: 24.5
 - Batch size L: 12
 - Boil size L: 16.85
 
 ### Fermentables
-  - 2.3 kg Swaen Pilsner (60.05%, The Swaen, 1.9 EBC)
-  - 1.15 kg Swaen Munich Light (30.03%, The Swaen, 6.6 EBC)
-  - 0.22 kg Carafa Special II (5.74%, Weyermann, 558.376 EBC)
-  - 0.16 kg GoldSwaen Classic (4.18%, The Swaen, 61 EBC)
+  - 2.3 kg Swaen Pilsner (62.67%, The Swaen, 1.9 EBC)
+  - 1.15 kg Swaen Munich Light (31.34%, The Swaen, 6.6 EBC)
+  - 0.22 kg Carafa Special II (5.99%, Weyermann, 558.376 EBC)
 
 ### Hops
-  - 25 g Hallertau Perle - Boil, 30 min, 6.3% AA, 19.7 IBU
+  - 25 g Hallertau Perle - Boil, 30 min, 6.3% AA, 19.9 IBU
   - 30 g Hallertauer Mittelfrueh - Boil, 5 min, 3.2% AA, 3 IBU
   - 20 g Saaz - Boil, 5 min, 2.6% AA, 1.6 IBU
 
 ### Yeast
-  - 250 ml WHC Lab Einstein - 9–16 °C; 80% attenuation
+  - 2 pkg Lallemand (LalBrew) Diamond Lager - 10–15 °C; 80% attenuation
 
 ### Miscellaneous
   - 3 g Calcium Chloride (CaCl2) - Mash, Water Agent
@@ -977,15 +976,15 @@ No dry hops
 
 ### Fermentation profile
 - Profile: Lager (Standard)
-  - Primary: 11 °C for 6 days
-  - Primary: 14 °C for 4 days
-  - Crash : 2 °C for 5 days
+  - Primary: 17 °C for 1 days
+  - Primary: 12 °C for 5 days; ramp 5
+  - Crash : 17 °C for 3 days
 
 ### Water profile
 - Profile: spar spring
 - Ca 67.11, Mg 0.2, Na 3.3, Cl 81.5, SO4 61.37, HCO3 3.4
 - SO4/Cl ratio: 0.75
-- Target mash pH: 5.31
+- Target mash pH: 5.34
 
 
 ## Karoo Ale
