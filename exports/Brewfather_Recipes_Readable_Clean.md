@@ -1,4 +1,4 @@
-# Brewfather Recipes - Clean Readable Master - updated 2026-12-15 23:10
+# Brewfather Recipes - Clean Readable Master - updated 2026-12-16 15:09
 
 Total recipes: 26
 
