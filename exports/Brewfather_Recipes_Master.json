@@ -23562,12 +23562,12 @@
     "_ev": 2,
     "_id": "6uXxDtvdy8UOY2sOfjUUUeSVldFbeu",
     "_init": true,
-    "_rev": "yDafFrXukCaJVUnVCM3FcAPVIBixTt",
+    "_rev": "kqgYDyLAY92cdzrugxme666fZV5egD",
     "_timestamp": {
-      "_nanoseconds": 548000000,
-      "_seconds": 1797492990
+      "_nanoseconds": 866000000,
+      "_seconds": 1797502225
     },
-    "_timestamp_ms": 1797492990548,
+    "_timestamp_ms": 1797502225866,
     "_type": "recipe",
     "_uid": "iPD6GM7QMGbK1uTM33gRwN6czDG3",
     "_version": "3.1.6",
@@ -24576,7 +24576,7 @@
       }
     ],
     "name": "Saison",
-    "notes": "First attempt at saison. \nUsing farmhouse yeast. \nStart at 24 and freerise / slow rise to 28 hopefully to get more flavor from the yeast. \nTable sugar to get it dryer. ",
+    "notes": "First attempt at saison. \nUsing farmhouse yeast. \nStart at 24 and freerise / slow rise to 28 hopefully to get more flavor from the yeast. \nTable sugar to get it dryer. \nWater ph before additions 6.",
     "nutrition": {
       "calories": {
         "alcohol": 33.52971628710739,
@@ -24639,7 +24639,7 @@
     "type": "All Grain",
     "updatedBy": "user",
     "water": {
-      "acidPhAdjustment": -0.17791,
+      "acidPhAdjustment": -0.37081,
       "diluted": null,
       "dilutionAmount": 0,
       "dilutionPercentage": null,
@@ -24683,9 +24683,9 @@
       "mashAdjustments": {
         "acids": [
           {
-            "alkalinityMeqL": -1.3556521355139322,
+            "alkalinityMeqL": -1.0143908873312135,
             "amount": 2,
-            "bicarbonate": -82.71647070051809,
+            "bicarbonate": -61.87784412720402,
             "chloride": 0,
             "concentration": 80,
             "sulfate": 0,
@@ -24714,8 +24714,8 @@
         "sulfate": 101.811,
         "volume": 20.26
       },
-      "mashPh": 5.46,
-      "mashPhDistilled": 5.69,
+      "mashPh": 5.28,
+      "mashPhDistilled": 5.72,
       "mashTargetDiff": null,
       "mashWaterAmount": null,
       "meta": {
@@ -24726,6 +24726,7 @@
         "calciumChloride": {
           "auto": false,
           "form": "dihydrate",
+          "liquidUnit": "g",
           "mash": true,
           "sparge": false
         },
@@ -24744,7 +24745,7 @@
           "mash": true,
           "sparge": false
         },
-        "phCalculationEngine": "current",
+        "phCalculationEngine": "waterEngine2",
         "sodiumBicarbonate": {
           "auto": false,
           "mash": true,
@@ -24877,9 +24878,9 @@
       "totalAdjustments": {
         "acids": [
           {
-            "alkalinityMeqL": -1.3556521355139322,
+            "alkalinityMeqL": -1.0143908873312135,
             "amount": 2,
-            "bicarbonate": -82.71647070051809,
+            "bicarbonate": -61.87784412720402,
             "chloride": 0,
             "concentration": 80,
             "sulfate": 0,

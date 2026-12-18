@@ -1,6 +1,97 @@
-# Brewfather Batches - Clean Readable Master - updated 2026-12-17 10:01
+# Brewfather Batches - Clean Readable Master - updated 2026-12-18 09:43
 
-Total batches: 46
+Total batches: 47
+
+## Batch #52 - Saison
+
+### Overview
+- Status: Fermenting
+- Style: Saison
+- Type: All Grain
+- Brewer: Ernst Gouws
+- Brew date: 2026-12-17
+- Fermentation start: 2026-12-17
+- Kegging / bottling date: 2026-12-27
+
+### Targets vs actuals
+| Item | Target | Actual |
+|---|---:|---:|
+| OG | 1.051 | 1.046 |
+| FG | 1.005 |  |
+| ABV % | 6.04 | 5.4 |
+| IBU | 27.3 | 26 |
+| Colour EBC | 5.6 | 5.4 |
+| Pre-boil gravity | 1.036 | 1.037 |
+| Post-boil gravity | 1.051 | 1.045 |
+| Mash pH | 5.28 | 5.37 |
+| Batch size L | 12 | 13 |
+| Boil size L | 18.6 | 18.9 |
+| Kegged / bottling volume L | 10 |  |
+| Brewhouse efficiency % | 57.9 | 57.03 |
+| Mash efficiency % | 70 | 73.1 |
+| Measured attenuation % |  | 88.7 |
+
+### Equipment / volumes
+- Equipment profile: 12 liter setup (clear transfer)
+- Sparge formula: 0
+- Boil-off per hour L: 3.5
+- Fermenter loss L: 2
+- Trub/chiller loss L: 2.5
+
+### Fermentables
+  - 2.5 kg Swaen Pilsner (77.16%, The Swaen, 1.9 EBC)
+  - 0.3 kg Swaen Vienna (9.26%, The Swaen, 5.1 EBC)
+  - 0.23 kg Sugar, Table (Sucrose) (7.1%, 1 EBC)
+  - 0.2 kg Swaen Munich Light (6.17%, The Swaen, 6.6 EBC)
+  - 0.01 kg Carafa Special II (0.31%, Weyermann, 558.376 EBC)
+
+### Hops
+  - 15 g Hallertau Perle - Boil, 60 min, 6.3% AA, 16.8 IBU
+  - 10 g Hallertau Perle - Boil, 15 min, 6.3% AA, 5.3 IBU
+  - 25 g Hallertau Perle - Boil, 5 min, 6.3% AA, 5.2 IBU
+
+### Yeast
+  - 1 pkg Lallemand (LalBrew) Farmhouse - 20–30 °C; 80% attenuation
+
+### Miscellaneous / water agents / finings
+  - 1.5 g Baking Soda (NaHCO3) - Mash, Water Agent
+  - 2.5 g Calcium Chloride (CaCl2) - Mash, Water Agent
+  - 1 g Epsom Salt (MgSO4) - Mash, Water Agent
+  - 3 g Gypsum (CaSO4) - Mash, Water Agent
+  - 2 ml Lactic Acid - Mash, Water Agent
+  - 5 g Yeast Nutrients - Boil, Other, 15 min
+  - 5 g Irish Moss - Boil, Fining, 10 min
+
+### Mash profile
+- Profile: High fermentability plus mash out
+  - Temperature: 64 °C for 45 min
+  - Mash Out: 78 °C for 10 min
+
+### Fermentation profile
+- Profile: Lager (Standard)
+  - Primary: 24 °C for 2 days; ramp 2
+  - Primary: 28 °C for 6 days
+
+### Water profile
+- Profile: pnp centre h20 bar
+- Ca 68.11, Mg 4.87, Na 20.26, Cl 59.51, SO4 101.81, HCO3 52.6
+- SO4/Cl ratio: 1.71
+- Target mash pH: 5.28
+
+### Recipe notes
+First attempt at saison. 
+Using farmhouse yeast. 
+Start at 24 and freerise / slow rise to 28 hopefully to get more flavor from the yeast. 
+Table sugar to get it dryer. 
+Water ph before additions 6.
+
+### Taste
+- Rating: 0
+
+### Batch log / status notes
+  - 2026-12-17 18:55 Fermenting (statusChanged)
+  - 2026-12-17 18:55 Fermenting: Pitched 1 pack of yeast at 23 dc
+
 
 ## Batch #51 - Marigold Lager
 
