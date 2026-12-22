@@ -2,17 +2,17 @@
   {
     "_archived": false,
     "_created": {
-      "_nanoseconds": 739000000,
-      "_seconds": 1797502235
+      "_nanoseconds": 668000000,
+      "_seconds": 1797842634
     },
     "_id": "fFmzqO1AprPLiRDffnuyHbLKCQGLWw",
     "_init": true,
-    "_rev": "PN2nN4NGXRLtW6cOG856jlEDZreC1Q",
+    "_rev": "mMR0iw8UZ8ehOssX013OiqCzJYQ1F7",
     "_timestamp": {
-      "_nanoseconds": 798000000,
-      "_seconds": 1797526547
+      "_nanoseconds": 668000000,
+      "_seconds": 1797842634
     },
-    "_timestamp_ms": 1797526547798,
+    "_timestamp_ms": 1797842634668,
     "_type": "batch",
     "_version": "3.1.6",
     "batchFermentables": [
@@ -785,12 +785,62 @@
       {
         "active": true,
         "dayEvent": false,
-        "description": "Fermentation Profile Step: Primary (Fermentation) @ 28 °C",
-        "descriptionHTML": "Fermentation Profile Step:<br>Primary (Fermentation) @ 28 °C",
-        "eventText": "Primary (Fermentation) @ 28 °C",
+        "description": "Fermentation Profile Step: Primary (Fermentation) @ 24 °C",
+        "descriptionHTML": "Fermentation Profile Step:<br>Primary (Fermentation) @ 24 °C",
+        "eventText": "Primary (Fermentation) @ 24 °C",
         "eventType": "event-batch-ferm-step",
-        "time": 1797840000000,
+        "time": 1797580800000,
         "title": "Fermentation Step - Batch #52 (Saison)"
+      },
+      {
+        "active": true,
+        "dayEvent": false,
+        "description": "Fermentation Profile Step: Primary (Fermentation) @ 25 °C",
+        "descriptionHTML": "Fermentation Profile Step:<br>Primary (Fermentation) @ 25 °C",
+        "eventText": "Primary (Fermentation) @ 25 °C",
+        "eventType": "event-batch-ferm-step",
+        "time": 1797667200000,
+        "title": "Fermentation Step - Batch #52 (Saison)"
+      },
+      {
+        "active": true,
+        "dayEvent": false,
+        "description": "Fermentation Profile Step: Primary (Fermentation) @ 25 °C",
+        "descriptionHTML": "Fermentation Profile Step:<br>Primary (Fermentation) @ 25 °C",
+        "eventText": "Primary (Fermentation) @ 25 °C",
+        "eventType": "event-batch-ferm-step",
+        "time": 1797926400000,
+        "title": "Fermentation Step - Batch #52 (Saison)"
+      },
+      {
+        "active": true,
+        "dayEvent": false,
+        "description": "Fermentation Profile Step: crash @ 4 °C",
+        "descriptionHTML": "Fermentation Profile Step:<br>crash @ 4 °C",
+        "eventText": "crash @ 4 °C",
+        "eventType": "event-batch-ferm-step",
+        "time": 1798444800000,
+        "title": "Fermentation Step - Batch #52 (Saison)"
+      },
+      {
+        "active": true,
+        "dayEvent": false,
+        "description": "Fermentation Profile Step: Ramp to 4 °C over 4 days - crash",
+        "descriptionHTML": "Fermentation Profile Step:<br>Ramp to 4 °C over 4 days - crash",
+        "eventText": "Ramp to 4 °C over 4 days - crash",
+        "eventType": "event-batch-ferm-step",
+        "time": 1798099200000,
+        "title": "Fermentation Step - Batch #52 (Saison)"
+      },
+      {
+        "active": true,
+        "dayEvent": false,
+        "description": "Fermentation Profile Step: Completed - crash @ 4 °C",
+        "descriptionHTML": "Fermentation Profile Step:<br>Completed - crash @ 4 °C",
+        "eventText": "Completed - crash @ 4 °C",
+        "eventType": "event-batch-ferm-completed",
+        "time": 1798790400000,
+        "title": "Completed - Batch #52 (Saison)"
       }
     ],
     "featureContracts": {
@@ -842,12 +892,12 @@
       "_id": "6uXxDtvdy8UOY2sOfjUUUeSVldFbeu",
       "_init": true,
       "_public": false,
-      "_rev": "kqgYDyLAY92cdzrugxme666fZV5egD",
+      "_rev": "mp2v04RT2Z8GqN5VfdzDm5fi03JseE",
       "_timestamp": {
-        "_nanoseconds": 866000000,
-        "_seconds": 1797502225
+        "_nanoseconds": 661000000,
+        "_seconds": 1797842634
       },
-      "_timestamp_ms": 1797502225866,
+      "_timestamp_ms": 1797842634661,
       "_type": "recipe",
       "_uid": "iPD6GM7QMGbK1uTM33gRwN6czDG3",
       "_version": "3.1.6",
@@ -1433,21 +1483,53 @@
           {
             "actualTime": 1797458400000,
             "displayPressure": null,
+            "displayStepTemp": 23,
+            "pressure": null,
+            "ramp": null,
+            "stepTemp": 23,
+            "stepTime": 1,
+            "type": "Primary"
+          },
+          {
+            "actualTime": 1797544800000,
+            "displayPressure": null,
             "displayStepTemp": 24,
             "pressure": null,
-            "ramp": 2,
+            "ramp": null,
             "stepTemp": 24,
+            "stepTime": 1,
+            "type": "Primary"
+          },
+          {
+            "actualTime": 1797631200000,
+            "displayPressure": null,
+            "displayStepTemp": 25,
+            "pressure": null,
+            "ramp": null,
+            "stepTemp": 25,
+            "stepTime": 3,
+            "type": "Primary"
+          },
+          {
+            "actualTime": 1797890400000,
+            "displayPressure": null,
+            "displayStepTemp": 25,
+            "pressure": null,
+            "ramp": null,
+            "stepTemp": 25,
             "stepTime": 2,
             "type": "Primary"
           },
           {
-            "actualTime": 1797804000000,
+            "actualRampTime": 1798063200000,
+            "actualTime": 1798408800000,
             "displayPressure": null,
-            "displayStepTemp": 28,
+            "displayStepTemp": 4,
+            "name": "crash",
             "pressure": null,
-            "ramp": null,
-            "stepTemp": 28,
-            "stepTime": 6,
+            "ramp": 4,
+            "stepTemp": 4,
+            "stepTime": 4,
             "type": "Primary"
           }
         ]
@@ -1875,8 +1957,7 @@
       "path": "/Saison/",
       "postBoilGravity": 1.050592319,
       "preBoilGravity": 1.036,
-      "primaryTemp": 24,
-      "public": false,
+      "primaryTemp": 23,
       "rbRatio": 0.61,
       "searchTags": [],
       "style": {

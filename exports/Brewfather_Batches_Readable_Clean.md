@@ -1,4 +1,4 @@
-# Brewfather Batches - Clean Readable Master - updated 2026-12-21 10:22
+# Brewfather Batches - Clean Readable Master - updated 2026-12-22 10:27
 
 Total batches: 47
 
@@ -69,8 +69,11 @@ Total batches: 47
 
 ### Fermentation profile
 - Profile: Lager (Standard)
-  - Primary: 24 °C for 2 days; ramp 2
-  - Primary: 28 °C for 6 days
+  - Primary: 23 °C for 1 days
+  - Primary: 24 °C for 1 days
+  - Primary: 25 °C for 3 days
+  - Primary: 25 °C for 2 days
+  - crash: 4 °C for 4 days; ramp 4
 
 ### Water profile
 - Profile: pnp centre h20 bar
