@@ -7,12 +7,12 @@
     },
     "_id": "fFmzqO1AprPLiRDffnuyHbLKCQGLWw",
     "_init": true,
-    "_rev": "mMR0iw8UZ8ehOssX013OiqCzJYQ1F7",
+    "_rev": "ihNPMRyux6bj8igdEEg0JjWv1GRItt",
     "_timestamp": {
-      "_nanoseconds": 668000000,
-      "_seconds": 1797842634
+      "_nanoseconds": 506000000,
+      "_seconds": 1798261645
     },
-    "_timestamp_ms": 1797842634668,
+    "_timestamp_ms": 1798261645506,
     "_type": "batch",
     "_version": "3.1.6",
     "batchFermentables": [
@@ -744,10 +744,10 @@
     },
     "estimatedBuGuRatio": 0.57,
     "estimatedColor": 5.4,
-    "estimatedFg": 1.005,
+    "estimatedFg": 1.006,
     "estimatedIbu": 26,
     "estimatedOg": 1.046,
-    "estimatedRbRatio": 0.64,
+    "estimatedRbRatio": 0.63,
     "estimatedTotalGravity": 1.046,
     "events": [
       {
@@ -854,12 +854,13 @@
     "hidden": false,
     "hideBatchEvents": true,
     "mashStepsCount": 2,
-    "measuredAbv": 5.4,
-    "measuredAttenuation": 88.7,
+    "measuredAbv": 5.3,
+    "measuredAttenuation": 86.5,
     "measuredBatchSize": 13,
     "measuredBoilSize": 18.9,
     "measuredConversionEfficiency": null,
     "measuredEfficiency": 57.03,
+    "measuredFg": 1.006,
     "measuredKettleEfficiency": 54.55,
     "measuredKettleSize": 16,
     "measuredMashEfficiency": 73.1,

@@ -1,4 +1,4 @@
-# Brewfather Batches - Clean Readable Master - updated 2026-12-25 10:32
+# Brewfather Batches - Clean Readable Master - updated 2026-12-26 10:07
 
 Total batches: 47
 
@@ -17,8 +17,8 @@ Total batches: 47
 | Item | Target | Actual |
 |---|---:|---:|
 | OG | 1.051 | 1.046 |
-| FG | 1.005 |  |
-| ABV % | 6.04 | 5.4 |
+| FG | 1.005 | 1.006 |
+| ABV % | 6.04 | 5.3 |
 | IBU | 27.3 | 26 |
 | Colour EBC | 5.6 | 5.4 |
 | Pre-boil gravity | 1.036 | 1.037 |
@@ -29,7 +29,7 @@ Total batches: 47
 | Kegged / bottling volume L | 10 |  |
 | Brewhouse efficiency % | 57.9 | 57.03 |
 | Mash efficiency % | 70 | 73.1 |
-| Measured attenuation % |  | 88.7 |
+| Measured attenuation % |  | 86.5 |
 
 ### Equipment / volumes
 - Equipment profile: 12 liter setup (clear transfer)
